@@ -1,9 +1,9 @@
 <script setup>
-import { useProductStore } from './stores/products';
+import { useProductStore } from './products/product'
 import FeedNode from './Feed/FeedNode.vue'
 import HeaderApp from './HeaderApp.vue'
 
-const productStore = useProductStore();
+const productStore = useProductStore()
 </script>
 
 <template>

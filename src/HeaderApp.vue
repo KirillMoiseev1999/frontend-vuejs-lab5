@@ -1,7 +1,7 @@
 <script setup>
-import { useProductStore } from './stores/products';
+import { useProductStore } from './products/product'
 
-const productStore = useProductStore();
+const productStore = useProductStore()
 </script>
 
 <template>

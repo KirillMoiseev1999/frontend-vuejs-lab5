@@ -1,12 +1,12 @@
 <script setup>
-import { inject } from 'vue';
-import { useProductStore } from '@/stores/products';
-import CommentCount from './view/CommentCount.vue';
-import LikeCount from './view/LikeCount.vue';
-import ViewCount from './view/ViewCount.vue';
+import { inject } from 'vue'
+import { useProductStore } from '@/products/product'
+import CommentCount from './view/CommentCount.vue'
+import LikeCount from './view/LikeCount.vue'
+import ViewCount from './view/ViewCount.vue'
 
-const productStore = useProductStore();
-const product = inject('product');
+const productStore = useProductStore()
+const product = inject('product')
 </script>
 
 <template>

@@ -1,6 +1,6 @@
 import { ref } from 'vue'
 
-export function useMedia(initial) {
+export function composable(initial) {
   const count = ref(initial)
   const isActive = ref(false)
 
